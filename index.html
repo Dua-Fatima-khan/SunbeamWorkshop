@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My First CSS Webpage (Inline)</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f1ea; padding: 30px; margin: 0;">
+
+  <!-- ===== HEADING ===== -->
+  <h1 style="text-align: center; color: #7b2d8e; font-size: 36px; font-weight: 800; margin-bottom: 10px;">
+    Welcome To My Page
+  </h1>
+
+  <p style="text-align: center; color: #555; font-size: 16px; margin-bottom: 40px;">
+    A simple page built using only inline CSS
+  </p>
+
+  <!-- ===== SINGLE STYLED BOX (padding, margin, border, border-radius) ===== -->
+  <div style="
+    background-color: #7b2d8e;
+    color: white;
+    padding: 20px;
+    margin: 0 auto 40px auto;
+    border: 3px solid #4a1a57;
+    border-radius: 12px;
+    max-width: 400px;
+    text-align: center;
+  ">
+    This box shows padding, margin, border, and border-radius all working together.
+  </div>
+
+  <!-- ===== FLEXBOX: 3 CARDS SIDE BY SIDE ===== -->
+  <!-- display: flex on the PARENT makes the 3 divs below sit in a row -->
+  <div style="
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  ">
+
+    <div style="background-color: white; border: 2px solid #ddd; border-radius: 10px; padding: 20px; flex: 1; min-width: 180px; text-align: center;">
+      <h3 style="color: #7b2d8e; margin-bottom: 8px; font-size: 18px;">Card One</h3>
+      <p style="font-size: 14px; color: #555;">These three cards sit side by side because of display: flex.</p>
+    </div>
+
+    <div style="background-color: white; border: 2px solid #ddd; border-radius: 10px; padding: 20px; flex: 1; min-width: 180px; text-align: center;">
+      <h3 style="color: #7b2d8e; margin-bottom: 8px; font-size: 18px;">Card Two</h3>
+      <p style="font-size: 14px; color: #555;">They're evenly spaced using justify-content: space-between.</p>
+    </div>
+
+    <div style="background-color: white; border: 2px solid #ddd; border-radius: 10px; padding: 20px; flex: 1; min-width: 180px; text-align: center;">
+      <h3 style="color: #7b2d8e; margin-bottom: 8px; font-size: 18px;">Card Three</h3>
+      <p style="font-size: 14px; color: #555;">On a small screen, they'll wrap to a new line automatically.</p>
+    </div>
+
+  </div>
+
+  <!-- ===== FLEXBOX: BUTTONS IN A ROW, CENTERED ===== -->
+  <div style="display: flex; justify-content: center; gap: 15px;">
+
+    <button style="background-color: #7b2d8e; color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer;">
+      Get Started
+    </button>
+
+    <button style="background-color: white; color: #7b2d8e; padding: 12px 24px; border: 2px solid #7b2d8e; border-radius: 8px; font-weight: bold; cursor: pointer;">
+      Learn More
+    </button>
+
+  </div>
+
+</body>
+</html>
